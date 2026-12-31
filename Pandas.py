@@ -29,3 +29,30 @@ print(df[['id','price']].tail(10).min())
 # even price from 1st 5 rows
 res = df.head(5)
 print(res[res['price'] % 2==0])
+
+# Index and Slicing
+
+# Print all rows of the 1st column
+print(df.iloc[0:,0])
+
+# Print all columns of 2nd row
+print(df.iloc[2,0:])
+
+# Print last column
+print(df.iloc[0:,-1])
+
+# Print 1st 2 columns
+print(df.iloc[0:,-2:])
+
+# Print 1st 2 rows
+print(df.iloc[:2,:]) 
+
+# Print 1st 2 rows of 1st 3 columns
+print(df.iloc[0:2,0:3])
+
+# Last 5 rows, last 3 columns
+print(df.iloc[-5:,-3:])
+
+# 1st 10 rows, 1st 5 rows
+print(df.iloc[0:10,0:5])
+
